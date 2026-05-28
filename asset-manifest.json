@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/react-gh-pages/static/css/main.bdaf2999.css",
-    "main.js": "/react-gh-pages/static/js/main.a935f639.js",
+    "main.js": "/react-gh-pages/static/js/main.aaed8b9a.js",
     "index.html": "/react-gh-pages/index.html",
     "main.bdaf2999.css.map": "/react-gh-pages/static/css/main.bdaf2999.css.map",
-    "main.a935f639.js.map": "/react-gh-pages/static/js/main.a935f639.js.map"
+    "main.aaed8b9a.js.map": "/react-gh-pages/static/js/main.aaed8b9a.js.map"
   },
   "entrypoints": [
     "static/css/main.bdaf2999.css",
-    "static/js/main.a935f639.js"
+    "static/js/main.aaed8b9a.js"
   ]
 }
